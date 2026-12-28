@@ -1,0 +1,19 @@
+{
+  "name": "塔罗秘境 · Tarot Sanctuary",
+  "short_name": "塔罗秘境",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100b1b",
+  "theme_color": "#120d20",
+  "description": "紫金神秘风塔罗抽牌与解读",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
